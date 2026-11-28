@@ -303,7 +303,6 @@
 127.0.0.1 switchadhub.com
 127.0.0.1 sycbbs.com
 127.0.0.1 synacast.com
-127.0.0.1 sysdig.com
 127.0.0.1 talkingdata.com
 127.0.0.1 talkingdata.net
 127.0.0.1 tansuotv.com
