@@ -1,6 +1,7 @@
 @@||10010.com^$generichide
 @@||10086.cn^$generichide
 @@||17173im.allyes.com^
+@@||1991421.cn^$generichide
 @@||199it.com^$generichide
 @@||1keydata.com^$generichide
 @@||3dpchip.com^$generichide
@@ -266,7 +267,6 @@
 @@||jsfiddle.net^$generichide
 @@||jsjiami.com^$generichide
 @@||juduo.cc^$generichide
-@@||kantie.org^$generichide
 @@||laosu.cf^$generichide
 @@||league-funny.com^$script,~third-party
 @@||lemon.baidu.com^
@@ -412,7 +412,6 @@
 @@||tvb.com^$generichide
 @@||tvbanywherena.com^$generichide
 @@||twitch.tv^$generichide
-@@||udp2p.com^$generichide
 @@||ui.ads.microsoft.com^$~third-party
 @@||uiadmin.net^$generichide
 @@||upxin.net^$generichide
