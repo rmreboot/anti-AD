@@ -13,7 +13,6 @@
 @@||58b.tv^$generichide
 @@||5qidgde.com^$generichide
 @@||85po.com^$generichide
-@@||99ybcc.com^$generichide
 @@||aboluowang.com^$generichide
 @@||accounts.google.com^$generichide
 @@||accounts.google.com^$popup
@@ -266,7 +265,10 @@
 @@||joyk.com^$generichide
 @@||jsfiddle.net^$generichide
 @@||jsjiami.com^$generichide
+@@||jsxx.gds.edu.cn^$genericblock
 @@||juduo.cc^$generichide
+@@||kantie.org^$generichide
+@@||kejilion.pro^$generichide
 @@||laosu.cf^$generichide
 @@||league-funny.com^$script,~third-party
 @@||lemon.baidu.com^
